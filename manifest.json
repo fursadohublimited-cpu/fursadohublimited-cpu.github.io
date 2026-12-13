@@ -1,0 +1,20 @@
+{
+  "name": "Fursado Hub Centre",
+  "short_name": "Fursado",
+  "description": "Courses, applications, status checks and school services from Fursado Hub Centre, Nairobi.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B2545",
+  "theme_color": "#0B2545",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Staff login", "url": "./?page=admin", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] }
+  ]
+}
